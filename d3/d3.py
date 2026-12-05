@@ -32,3 +32,7 @@ with open("./input.txt") as f:
                                 count += 1
     print(count)
 
+
+# future optimization:
+# - hash every # coordinate (x, y) instead of iterating over entire arr each time
+# - iterate every pair and check set for other corners
